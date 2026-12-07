@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#111214">
+    <title>Digital Silence</title>
+    <style>
+      :root {
+        color-scheme: dark;
+        font-family: system-ui, sans-serif;
+        background: #111214;
+        color: #f3f1ec;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        min-height: 100vh;
+        margin: 0;
+        display: grid;
+        place-items: center;
+        padding: 2rem;
+      }
+
+      main {
+        width: min(100%, 34rem);
+      }
+
+      h1 {
+        margin: 0 0 1rem;
+        font-size: clamp(2.5rem, 9vw, 4.5rem);
+        font-weight: 500;
+        letter-spacing: -0.055em;
+        line-height: 1;
+      }
+
+      p {
+        margin: 0 0 2.5rem;
+        color: #c4c2bd;
+        font-size: 1.05rem;
+        line-height: 1.7;
+      }
+
+      audio {
+        display: block;
+        width: 100%;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>Digital Silence</h1>
+      <p>This is an audio story. Put on headphones, click play, and listen until the end.</p>
+      <audio controls preload="metadata" aria-label="Digital Silence audio story">
+        <source src="assets/audiostoryfinal.mp3" type="audio/mpeg">
+        Your browser does not support audio playback.
+      </audio>
+    </main>
+  </body>
+</html>
